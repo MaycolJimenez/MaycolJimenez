@@ -1,13 +1,20 @@
-<h1 align="center">👾 JERY MAYCOL JIMENEZ CARBALLO 👾</h1>
-<h3 align="center">🎮 Full Stack Developer | Player Level: ∞ 🎮</h3>
-
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=16&duration=3000&pause=1000&color=00FF00&center=true&vCenter=true&width=600&lines=Loading+Player+Profile...;Press+START+to+continue;Full+Stack+Developer+Unlocked!" alt="Typing SVG" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF00FF,50:00FFFF,100:FF6EC7&height=200&section=header&text=JERY%20MAYCOL%20JIMENEZ&fontSize=42&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=Full%20Stack%20Developer%20%7C%20Player%20Level%20%E2%88%9E&descAlignY=55&descSize=20" alt="header banner"/>
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=MaycolJimenez&label=PROFILE+VIEWS&color=0e75b6&style=for-the-badge" alt="profile views"/>
-  <img src="https://img.shields.io/badge/STATUS-ONLINE-brightgreen?style=for-the-badge&logo=discord" alt="status"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=15&duration=2500&pause=800&color=FF00FF&background=00000000&center=true&vCenter=true&width=700&lines=Loading+Player+Profile...;Press+START+to+continue;Full+Stack+Developer+Unlocked!;Achievement%3A+Coder+for+life+%F0%9F%8F%86" alt="Typing SVG" />
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=MaycolJimenez&label=PROFILE+VIEWS&color=FF00FF&style=for-the-badge&labelColor=000000" alt="profile views"/>
+  <img src="https://img.shields.io/badge/STATUS-ONLINE-39FF14?style=for-the-badge&logo=discord&logoColor=white&labelColor=000000" alt="status"/>
+  <img src="https://img.shields.io/badge/LEVEL-99-00FFFF?style=for-the-badge&logo=riotgames&logoColor=white&labelColor=000000" alt="level"/>
+  <img src="https://img.shields.io/badge/XP-9999%2F9999-FFD700?style=for-the-badge&logo=fireship&logoColor=white&labelColor=000000" alt="xp"/>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/%F0%9F%8E%AE_MAIN_QUEST-BUILD_AWESOME_APPS-FF6EC7?style=for-the-badge&labelColor=000000" alt="quest"/>
 </p>
 
 ---
@@ -31,22 +38,22 @@ Special Skill: Turning bugs into features
 ## 🎒 INVENTORY — TECH STACK
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
+  <img src="https://img.shields.io/badge/Java-FF6EC7?style=for-the-badge&logo=openjdk&logoColor=white&labelColor=000000" />
+  <img src="https://img.shields.io/badge/Python-00FFFF?style=for-the-badge&logo=python&logoColor=black&labelColor=000000" />
+  <img src="https://img.shields.io/badge/PHP-FF00FF?style=for-the-badge&logo=php&logoColor=white&labelColor=000000" />
+  <img src="https://img.shields.io/badge/JavaScript-FFD700?style=for-the-badge&logo=javascript&logoColor=black&labelColor=000000" />
+  <img src="https://img.shields.io/badge/TypeScript-00BFFF?style=for-the-badge&logo=typescript&logoColor=white&labelColor=000000" />
+  <img src="https://img.shields.io/badge/HTML5-FF4500?style=for-the-badge&logo=html5&logoColor=white&labelColor=000000" />
+  <img src="https://img.shields.io/badge/CSS3-1E90FF?style=for-the-badge&logo=css3&logoColor=white&labelColor=000000" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-  <img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white" />
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
-  <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" />
+  <img src="https://img.shields.io/badge/React-39FF14?style=for-the-badge&logo=react&logoColor=black&labelColor=000000" />
+  <img src="https://img.shields.io/badge/React_Native-FF00FF?style=for-the-badge&logo=react&logoColor=white&labelColor=000000" />
+  <img src="https://img.shields.io/badge/Node.js-00FF7F?style=for-the-badge&logo=node.js&logoColor=black&labelColor=000000" />
+  <img src="https://img.shields.io/badge/SQL-00CED1?style=for-the-badge&logo=mysql&logoColor=white&labelColor=000000" />
+  <img src="https://img.shields.io/badge/Docker-1E90FF?style=for-the-badge&logo=docker&logoColor=white&labelColor=000000" />
+  <img src="https://img.shields.io/badge/Figma-FF6EC7?style=for-the-badge&logo=figma&logoColor=white&labelColor=000000" />
 </p>
 
 ---
@@ -54,30 +61,38 @@ Special Skill: Turning bugs into features
 ## 📊 PLAYER STATS
 
 <p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=MaycolJimenez&show_icons=true&theme=radical&hide_border=true&count_private=true" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MaycolJimenez&layout=compact&theme=radical&hide_border=true" />
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=MaycolJimenez&show_icons=true&theme=synthwave&hide_border=true&count_private=true&icon_color=FF00FF&title_color=00FFFF&text_color=FFFFFF" />
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MaycolJimenez&layout=compact&theme=synthwave&hide_border=true&title_color=00FFFF&text_color=FFFFFF" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=MaycolJimenez&theme=radical&hide_border=true" alt="streak stats"/>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=MaycolJimenez&theme=neon-dark&hide_border=true&background=0D1117&stroke=00FFFF&ring=FF00FF&fire=FFD700&currStreakLabel=00FFFF" alt="streak stats"/>
 </p>
 
 <p align="center">
   <img src="https://github-profile-trophy.vercel.app/?username=MaycolJimenez&theme=radical&no-frame=true&row=1&column=7" alt="trophies"/>
 </p>
 
----
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:FF00FF,100:00FFFF&height=3&width=800" />
+</p>
 
 ## 📈 ACTIVITY GRAPH — QUEST LOG
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=MaycolJimenez&theme=react-dark&hide_border=true" alt="activity graph"/>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=MaycolJimenez&theme=synthwave&hide_border=true&bg_color=0D1117&color=00FFFF&line=FF00FF&point=FFD700" alt="activity graph"/>
 </p>
 
----
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:FF00FF,100:00FFFF&height=3&width=800" />
+</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/GAME_OVER%3F-INSERT_COIN_TO_CONTINUE-red?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/GAME_OVER%3F-INSERT_COIN_TO_CONTINUE-FF00FF?style=for-the-badge&labelColor=000000" />
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00FFFF,50:FF00FF,100:FFD700&height=100&section=footer" alt="footer wave"/>
 </p>
 
 <p align="center">⭐ Gracias por visitar mi perfil — ¡vuelve pronto por más updates! ⭐</p>
