@@ -61,26 +61,26 @@ Special Skill: Turning bugs into features
 ## 📊 PLAYER STATS
 
 <p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=MaycolJimenez&show_icons=true&theme=synthwave&hide_border=true&count_private=true&icon_color=FF00FF&title_color=00FFFF&text_color=FFFFFF" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MaycolJimenez&layout=compact&theme=synthwave&hide_border=true&title_color=00FFFF&text_color=FFFFFF" />
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=MaycolJimenez&show_icons=true&hide_border=true&count_private=true&bg_color=0D1117&icon_color=90EE90&title_color=1E90FF&text_color=FFFFFF" />
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MaycolJimenez&layout=compact&hide_border=true&bg_color=0D1117&title_color=1E90FF&text_color=FFFFFF" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=MaycolJimenez&theme=neon-dark&hide_border=true&background=0D1117&stroke=00FFFF&ring=FF00FF&fire=FFD700&currStreakLabel=00FFFF" alt="streak stats"/>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=MaycolJimenez&hide_border=true&background=0D1117&stroke=90EE90&ring=1E90FF&fire=90EE90&currStreakLabel=1E90FF&sideLabels=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=FFFFFF" alt="streak stats"/>
 </p>
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=MaycolJimenez&theme=radical&no-frame=true&row=1&column=7" alt="trophies"/>
+  <img src="https://github-profile-trophy.vercel.app/?username=MaycolJimenez&no-frame=true&row=1&column=7&theme=algolia" alt="trophies"/>
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:FF00FF,100:00FFFF&height=3&width=800" />
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:90EE90,100:1E90FF&height=3&width=800" />
 </p>
 
 ## 📈 ACTIVITY GRAPH — QUEST LOG
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=MaycolJimenez&theme=synthwave&hide_border=true&bg_color=0D1117&color=00FFFF&line=FF00FF&point=FFD700" alt="activity graph"/>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=MaycolJimenez&hide_border=true&bg_color=0D1117&color=90EE90&line=1E90FF&point=90EE90&area_color=1E90FF" alt="activity graph"/>
 </p>
 
 <p align="center">
